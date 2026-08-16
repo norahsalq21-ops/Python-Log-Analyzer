@@ -1,0 +1,1 @@
+2026-08-16 14:12:47 | Severity: MEDIUM | Possible brute-force attack from 10.0.0.25 | Attempts: 3

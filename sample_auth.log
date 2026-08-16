@@ -1,0 +1,7 @@
+Aug 16 10:15:01 kali sshd[101]: Failed password for admin from 192.168.1.50
+Aug 16 10:16:20 kali sshd[102]: Accepted password for kali from 192.168.1.10
+Aug 16 10:18:43 kali sudo[103]: session opened for user root
+Aug 16 10:20:11 kali sshd[104]: Failed password for root from 10.0.0.25
+Aug 16 10:23:10 kali sshd[106]: Failed password for root from 10.0.0.25
+Aug 16 10:24:30 kali sshd[107]: Failed password for admin from 10.0.0.25
+Aug 16 10:21:32 kali sudo[105]: authentication failure
